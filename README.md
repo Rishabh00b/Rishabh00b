@@ -57,7 +57,7 @@ available_for: Data Engineering / Analytics / Cloud Internships
 
 <div align="center">
 
-[Apache Airflow](https://github.com/apache/airflow) · [8 merged PRs](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ARishabh00b+is%3Amerged) · [3 open PRs](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ARishabh00b+is%3Aopen)
+[Apache Airflow](https://github.com/apache/airflow) · [8 merged PRs](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ARishabh00b+is%3Amerged) · [5 open PRs](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ARishabh00b+is%3Aopen)
 
 </div>
 
