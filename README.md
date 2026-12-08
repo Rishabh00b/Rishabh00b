@@ -57,10 +57,7 @@ available_for: Data Engineering / Analytics / Cloud Internships
 
 <div align="center">
 
-[![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-Contributor-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)](https://github.com/apache/airflow)
-
-[![Merged PRs](https://img.shields.io/github/issues-search?query=repo%3Aapache%2Fairflow%20is%3Apr%20is%3Amerged%20author%3ARishabh00b&label=Merged%20PRs&color=2EA043&style=for-the-badge&logo=github&logoColor=white&cacheSeconds=3600)](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ARishabh00b+is%3Amerged)
-[![Open PRs](https://img.shields.io/github/issues-search?query=repo%3Aapache%2Fairflow%20is%3Apr%20is%3Aopen%20author%3ARishabh00b&label=Open%20PRs&color=017CEE&style=for-the-badge&logo=github&logoColor=white&cacheSeconds=3600)](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ARishabh00b+is%3Aopen)
+[Apache Airflow](https://github.com/apache/airflow) · [Merged PRs](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ARishabh00b+is%3Amerged) · [Open PRs](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3ARishabh00b+is%3Aopen)
 
 </div>
 
