@@ -6,7 +6,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Rishabh0b)
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Rishabh0b) -->
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Rishabh_0b)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Rishabh00b@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=Rishabh00b&color=2E86C1&style=for-the-badge&label=PROFILE+VIEWS)
@@ -28,7 +28,7 @@ My work focuses on real-time streaming systems, batch data pipelines, cloud data
 ```yaml
 name: Rishabh Kumar Singh
 role: Data Engineer | Open Source Contributor
-education: B.Tech CSE (AI), KIET Group of Institutions
+education: B.Tech CSE (AI)
 graduation: 2028
 location: Delhi, India
 
